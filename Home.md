@@ -13,7 +13,7 @@
 **Drivers**
 * https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
-** ports ESP32 **
+**ports ESP32**
 https://github.com/G6EJD/ESP32-2.9-e-Paper-Module/blob/master/T5_V1.2_Schematic.pdf
 
 **E-Paper library**
