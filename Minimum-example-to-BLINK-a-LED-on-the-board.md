@@ -10,7 +10,7 @@
 
 * https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
-### Select card "TTGO LoRa -OLED V1" on the Arduino IDE 
+### Select card "TTGO LoRa-OLED V1" on the Arduino IDE 
 
 [![LED-IO22.png](https://i.postimg.cc/NG3DgHvN/LED-IO22.png)](https://postimg.cc/4n1VPndt)
 
