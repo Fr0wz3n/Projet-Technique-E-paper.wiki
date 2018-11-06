@@ -14,12 +14,12 @@
 * https://github.com/ZinggJM/GxEPD
 
 **ESP32 TTGO (epaper)**
-*https://github.com/osresearch/esp32-ttgo
-*https://github.com/LilyGO/TTGO-T5-ePaper1.54
+* https://github.com/osresearch/esp32-ttgo
+* https://github.com/LilyGO/TTGO-T5-ePaper1.54
 
 **ESP32_ePaper Example**
-*https://github.com/kodera2t/ESP32_ePaper_example
-*https://github.com/LilyGO/TTGO-T5
+* https://github.com/kodera2t/ESP32_ePaper_example
+* https://github.com/LilyGO/TTGO-T5
 
 
 
