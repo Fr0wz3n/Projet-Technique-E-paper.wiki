@@ -4,7 +4,7 @@
 
 ### Useful links 
 
-**Closest PIN configuration
+**Closest PIN configuration**
 * https://github.com/Fr0wz3n/Projet-Technique-E-paper/wiki
 
 **Difference between ESP8266 vs ESP32**
