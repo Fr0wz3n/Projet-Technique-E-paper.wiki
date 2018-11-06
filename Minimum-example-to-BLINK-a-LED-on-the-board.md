@@ -6,7 +6,7 @@
 
 ### Install the library ESP32 (ESP32 by Espressif Systems)
 
-* https://github.com/espressif/arduino-esp32#installation-instructions
+* https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md
 
 ### Install the drivers to select port (UART)
 
