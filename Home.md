@@ -25,6 +25,9 @@
 * https://github.com/kodera2t/ESP32_ePaper_example
 * https://github.com/LilyGO/TTGO-T5
 
+**How to add a library**
+* https://www.baldengineer.com/installing-arduino-library-from-github.html## 
+
 
 
 
