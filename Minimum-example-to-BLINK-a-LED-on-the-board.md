@@ -4,7 +4,7 @@
 
 * https://www.arduino.cc/en/Main/Software
 
-### Install the library ESP32 (ESP32 by Espressif Systems)
+### Install the ESP32 (ESP32 by Espressif Systems)
 
 * https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md
 
