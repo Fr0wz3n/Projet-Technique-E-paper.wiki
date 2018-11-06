@@ -5,21 +5,21 @@
 ### Useful links 
 
 **Difference between ESP8266 vs ESP32**
-https://www.cnx-software.com/2016/03/25/esp8266-and-esp32-differences-in-one-single-table/
+* https://www.cnx-software.com/2016/03/25/esp8266-and-esp32-differences-in-one-single-table/
 
 **Drivers**
-https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
+* https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
 **E-Paper library**
-https://github.com/ZinggJM/GxEPD
+* https://github.com/ZinggJM/GxEPD
 
 **ESP32 TTGO (epaper)**
-https://github.com/osresearch/esp32-ttgo
-https://github.com/LilyGO/TTGO-T5-ePaper1.54
+*https://github.com/osresearch/esp32-ttgo
+*https://github.com/LilyGO/TTGO-T5-ePaper1.54
 
 **ESP32_ePaper Example**
-https://github.com/kodera2t/ESP32_ePaper_example
-https://github.com/LilyGO/TTGO-T5
+*https://github.com/kodera2t/ESP32_ePaper_example
+*https://github.com/LilyGO/TTGO-T5
 
 
 
