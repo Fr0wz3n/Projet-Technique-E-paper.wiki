@@ -4,17 +4,15 @@
 
 ### Useful links 
 
-**Closest PIN configuration**
+**Closest PIN configuration / PORT ESP32**
 * https://github.com/lewisxhe/TTGO-T5/blob/master/Images/T5%201.8.jpg
+* https://github.com/G6EJD/ESP32-2.9-e-Paper-Module/blob/master/T5_V1.2_Schematic.pdf
 
 **Difference between ESP8266 vs ESP32**
 * https://www.cnx-software.com/2016/03/25/esp8266-and-esp32-differences-in-one-single-table/
 
 **Drivers**
-* https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
-
-**ports ESP32**
-* https://github.com/G6EJD/ESP32-2.9-e-Paper-Module/blob/master/T5_V1.2_Schematic.pdf
+* https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-driver
 
 **E-Paper library**
 * https://github.com/ZinggJM/GxEPD
