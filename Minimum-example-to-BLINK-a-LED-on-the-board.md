@@ -2,6 +2,8 @@
 
 ### Install the IDE Arduino
 
+* https://www.arduino.cc/en/Main/Software
+
 ### Install the library ESP32 (ESP32 by Espressif Systems)
 
 * https://github.com/espressif/arduino-esp32#installation-instructions
