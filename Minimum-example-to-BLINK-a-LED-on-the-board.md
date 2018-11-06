@@ -12,7 +12,7 @@
 
 ### Select card "TTGO LoRa -OLED V1" on the Arduino IDE 
 
-### Try this code using pin 22.
+### Try this code using pin 22
 
 ```Arduino
 #define LED_BUILTIN 22
