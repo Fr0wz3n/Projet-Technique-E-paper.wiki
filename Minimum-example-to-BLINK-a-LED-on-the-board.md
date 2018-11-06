@@ -8,7 +8,7 @@
 
 * https://github.com/espressif/arduino-esp32#installation-instructions
 
-### InstallDriver to select port (UART)
+### Install the drivers to select port (UART)
 
 * https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
