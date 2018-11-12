@@ -4,6 +4,8 @@
 
 ### Useful links 
 
+**https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT**
+
 **Closest PIN configuration / PORT ESP32**
 * https://github.com/lewisxhe/TTGO-T5/blob/master/Images/T5%201.8.jpg
 * https://github.com/G6EJD/ESP32-2.9-e-Paper-Module/blob/master/T5_V1.2_Schematic.pdf
