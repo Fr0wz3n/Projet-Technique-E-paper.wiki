@@ -11,7 +11,7 @@
 **Difference between ESP8266 vs ESP32**
 * https://www.cnx-software.com/2016/03/25/esp8266-and-esp32-differences-in-one-single-table/
 
-**Drivers**
+**CP210x USB to UART Bridge VCP Drivers**
 * https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
 **E-Paper library**
