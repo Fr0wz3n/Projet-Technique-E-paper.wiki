@@ -12,7 +12,7 @@
 * https://www.cnx-software.com/2016/03/25/esp8266-and-esp32-differences-in-one-single-table/
 
 **Drivers**
-* https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-driver
+* https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
 **E-Paper library**
 * https://github.com/ZinggJM/GxEPD
