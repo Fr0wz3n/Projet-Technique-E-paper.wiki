@@ -26,7 +26,7 @@
 
 ### Edit the example with the specification of the e-paper panel and the board : ESP32 and 2.13" E-Paper screen
 
-*Edit the l.91 (The number may change)
+* Edit the l.91 (The number may change)
 
 ```Arduino
 #if defined(ESP32)
@@ -48,7 +48,7 @@ GxEPD2_BW<GxEPD2_213, GxEPD2_213::HEIGHT> display(GxEPD2_213(/*CS=5*/ SS, /*DC=*
 #endif
 ```
 
-*edit the lines by commenting on them l.173 to l.184 except line l.174 (The numbers may change)
+* Edit the lines by commenting on them l.173 to l.184 except line l.174 (The numbers may change)
 
 ```Arduino
 #if !defined(__AVR) && !defined(_BOARD_GENERIC_STM32F103C_H_)
