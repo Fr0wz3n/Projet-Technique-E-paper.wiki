@@ -23,13 +23,6 @@
 * https://github.com/osresearch/esp32-ttgo
 * https://github.com/LilyGO/TTGO-T5-ePaper1.54
 
-**ESP32_ePaper Example**
-* https://github.com/kodera2t/ESP32_ePaper_example
-* https://github.com/LilyGO/TTGO-T5
-
-**How to add a library from github**
-* https://www.baldengineer.com/installing-arduino-library-from-github.html## 
-
 
 
 
