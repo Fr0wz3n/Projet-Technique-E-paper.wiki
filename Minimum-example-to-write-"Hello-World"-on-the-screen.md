@@ -85,3 +85,6 @@ GxEPD2_BW<GxEPD2_213, GxEPD2_213::HEIGHT> display(GxEPD2_213(/*CS=5*/ SS, /*DC=*
 
 #endif
 ```
+
+*The screen will turn on.
+[![Hello-World.jpg](https://i.postimg.cc/FsvDfqpR/Hello-World.jpg)](https://postimg.cc/7bBgdKp8)
