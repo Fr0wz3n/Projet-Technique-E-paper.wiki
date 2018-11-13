@@ -20,6 +20,8 @@
 
 ### Select card "ESP32 Dev Module" on the Arduino IDE
 
+* Tools/Boards
+
 ### Select the example from the librairy
 
 * File/Examples/GxEPD2/GxEPD2_Example
