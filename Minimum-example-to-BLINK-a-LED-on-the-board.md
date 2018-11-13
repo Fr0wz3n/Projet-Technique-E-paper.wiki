@@ -8,7 +8,7 @@
 
 * https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md
 
-### Install the drivers to select port (UART)
+### Install the CP210x USB to UART Bridge VCP Drivers
 
 * https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 
