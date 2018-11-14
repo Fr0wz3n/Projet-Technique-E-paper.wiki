@@ -23,6 +23,9 @@
 * https://github.com/osresearch/esp32-ttgo
 * https://github.com/LilyGO/TTGO-T5-ePaper1.54
 
+**Wifi ESP32**
+* https://arduino-esp8266.readthedocs.io/en/latest/esp8266wifi/soft-access-point-class.html
+
 
 
 
