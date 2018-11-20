@@ -17,7 +17,7 @@
 ### Install the tool for SPIFFs memory 
 
 * Download the folder "[tools](https://github.com/Fr0wz3n/Projet-Technique-E-paper/blob/master/tools.zip)" and copy it in your Arduino folder (usually Document/Arduino/)
-* Create a "data" folder in the same directory of your code project and put the _**serv.html**_
+* Create a "data" folder in the same directory of your code project and put the _**serv.html**_ inside
 
 ### Install the CP210x USB to UART Bridge VCP Drivers
 
