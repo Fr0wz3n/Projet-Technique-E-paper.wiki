@@ -38,6 +38,10 @@ Then open the SerialPort to read the IP adress to configure and use your device 
 
 [![html-serv.png](https://i.postimg.cc/3RgqV13B/html-serv.png)](https://postimg.cc/yg8nSFgg)
 
+And you get the result here :
+
+[![carte-recto.jpg](https://i.postimg.cc/9XnYwtJg/carte-recto.jpg)](https://postimg.cc/rz5rvW65)
+
 ### main.ino
 
 ```cpp
