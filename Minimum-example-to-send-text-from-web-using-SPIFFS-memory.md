@@ -36,6 +36,7 @@ You need to setup the wifi access point in the **_main.ino_** by changing :
 
 Then open the SerialPort to read the IP adress to configure and use your device to reach this address. One it's done you can access the webpage : 
 
+[![html-serv.png](https://i.postimg.cc/3RgqV13B/html-serv.png)](https://postimg.cc/yg8nSFgg)
 
 ### main.ino
 
