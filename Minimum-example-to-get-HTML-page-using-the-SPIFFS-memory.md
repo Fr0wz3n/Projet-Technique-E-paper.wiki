@@ -6,7 +6,7 @@
 * Run your code
 
 
-_Note_: Here is an example of code you can use ([download](https://github.com/Fr0wz3n/Projet-Technique-E-paper/blob/master/minimal_html_server.zip))👍 
+_Note_ : Here is an example of code you can use ([download](https://github.com/Fr0wz3n/Projet-Technique-E-paper/blob/master/minimal_html_server.zip))👍 
 ```Arduino
 #include <WiFi.h>
 #include "FS.h"
