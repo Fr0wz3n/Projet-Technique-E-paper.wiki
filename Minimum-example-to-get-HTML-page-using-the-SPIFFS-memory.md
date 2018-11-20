@@ -1,5 +1,5 @@
 * Include the libraries "WiFi.h" "FS.h""SPIFFS.h"
-* Download the folder "tools" and copy in your Arduino folder (usually Document/Arduino)
+* Download the folder "[tools](https://github.com/Fr0wz3n/Projet-Technique-E-paper/blob/master/tools.zip)" and copy in your Arduino folder (usually Document/Arduino)
 * Create a "data" folder in the same directory that your code and put your server file in it
 * In the IDE open the "tools" window and click on "ESP32 Sketch Data Upload"
 [![tuto.png](https://i.postimg.cc/tTb14V92/tuto.png)](https://postimg.cc/d7WQW3ky)
