@@ -25,8 +25,6 @@ Move from corner to corner of the origin point and do this clockwise clockwise.
 ### setFont(&arg1)
 Apply the font
 
-**arg1**
-
-* apply the font 
+**arg1**: font come from Adafruit-GFC-Library/Fonts/… .h
 
 
