@@ -24,7 +24,7 @@
 
 ### Run the following program
 
-### The following picures shows what you should get.
+### The following picture shows what you should get.
 
 [![IMG-20181127-172509.jpg](https://i.postimg.cc/59LGFTny/IMG-20181127-172509.jpg)](https://postimg.cc/QVNS24LZ)
 
