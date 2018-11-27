@@ -24,6 +24,10 @@
 
 ### Run the following program
 
+### The following picures shows what you should get.
+
+[![IMG-20181127-172509.jpg](https://i.postimg.cc/59LGFTny/IMG-20181127-172509.jpg)](https://postimg.cc/QVNS24LZ)
+
 ``` Cpp
 // Display Library example for SPI e-paper panels from Dalian Good Display and boards from Waveshare.
 // Requires HW SPI and Adafruit_GFX. Caution: these e-papers require 3.3V supply AND data lines!
