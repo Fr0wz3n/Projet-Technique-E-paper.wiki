@@ -14,6 +14,10 @@
 * Sketch/Include Library/Manage Librairies
 * https://github.com/ZinggJM/GxEPD2
 
+### Install the library of "Adafruit_GFX"
+
+* Sketch/Include Library/Manage Librairies
+
 ### Install the CP210x USB to UART Bridge VCP Drivers
 
 * https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
