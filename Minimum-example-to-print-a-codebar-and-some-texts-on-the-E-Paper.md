@@ -17,6 +17,7 @@
 ### Install the library of "Adafruit_GFX"
 
 * Sketch/Include Library/Manage Librairies
+* https://github.com/adafruit/Adafruit-GFX-Library
 
 ### Install the CP210x USB to UART Bridge VCP Drivers
 
