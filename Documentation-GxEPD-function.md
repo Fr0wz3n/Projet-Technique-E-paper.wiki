@@ -50,3 +50,39 @@ Apply the font
 display.setFont(&FreeMono12pt7b);
 ```
 
+## setTextColor(arg1)
+change the color of the text
+
+**arg1**: GXEPD_BLACK, GxEPD_DARKGREY, GxEPD_LIGHTGREY, GxEPD_WHITE
+
+### Example
+
+``` cpp
+
+display.setTextColor(GxEPD_WHITE);
+```
+
+
+## width()
+return the width of the screen
+
+### Example
+
+``` cpp
+
+display.width();
+```
+
+## height()
+return the height of the screen
+
+### Example
+
+``` cpp
+
+display.height();
+```
+
+##
+
+
