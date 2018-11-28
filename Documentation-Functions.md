@@ -40,7 +40,8 @@ display.setRotation(2);
 Apply the font
 
 **arg1**: font come from Adafruit-GFC-Library/Fonts/… .h
-Font[AdafruitFont](https://github.com/adafruit/Adafruit-GFX-Library/tree/master/Fonts)
+
+* [AdafruitFont](https://github.com/adafruit/Adafruit-GFX-Library/tree/master/Fonts)
 
 ### Example
 
