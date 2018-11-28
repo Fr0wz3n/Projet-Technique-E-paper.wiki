@@ -1,26 +1,26 @@
-## WaveShare E-Paper screen 2.13" 
+# WaveShare E-Paper screen 2.13" 
 
 [![Screen-Epaper-Orientation.png](https://i.postimg.cc/SjFtHNgH/Screen-Epaper-Orientation.png)](https://postimg.cc/n92kDZb1)
 
 These methods are used with the object **display**. 
 
-## Example
+### Example
 ```cpp
 
 display.setRotation(1);
 ```
 
-### display():
+## display():
 Refresh the screen
 
-## Example
+### Example
 
 ```cpp
 
 display.display();
 ```
 
-### setRotation(arg1): 
+## setRotation(arg1): 
 Move from corner to corner of the origin point and do this clockwise clockwise. 
 
 **arg1**
@@ -29,20 +29,20 @@ Move from corner to corner of the origin point and do this clockwise clockwise.
 * 2 : 180°
 * 3 : -90°
 
-# Example
+### Example
 
 ```cpp
 
 display.setRotation(2);
 ```
 
-### setFont(&arg1)
+## setFont(&arg1)
 Apply the font
 
 **arg1**: font come from Adafruit-GFC-Library/Fonts/… .h
 Font[AdafruitFont](https://github.com/adafruit/Adafruit-GFX-Library/tree/master/Fonts)
 
-# Example
+### Example
 
 ```cpp
 
